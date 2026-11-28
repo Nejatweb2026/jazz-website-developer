@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#06152e">
+<meta name="description" content="JAZZ Website Developer">
 <title>JAZZ | Website Developer</title>
 
 <style>
@@ -15,56 +16,58 @@
 }
 
 body {
-  font-family: Arial, sans-serif;
+  font-family: Arial, Helvetica, sans-serif;
   background: #06152e;
-  color: #ffffff;
-  line-height: 1.6;
-  transition: 0.4s;
+  color: #f5f8ff;
+  line-height: 1.7;
+  transition: background .4s, color .4s;
 }
 
 header {
   position: sticky;
   top: 0;
   z-index: 100;
-  background: #0a2550;
-  padding: 18px 8%;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  flex-wrap: wrap
-
-
-.menu-btn {
-  display: none;
-  background: transparent;
-  border: 1px solid #00c8ff;
-  color: white;
-  padding: 8px 12px;
-  cursor: pointer;
+  flex-wrap: wrap;
+  padding: 17px 8%;
+  background: #0a2550;
+  box-shadow: 0 3px 15px rgba(0,0,0,.25);
 }
 
 .logo {
-  font-size: 27px;
-  font-weight: bold;
   color: #00c8ff;
+  font-size: 28px;
+  font-weight: 900;
+  letter-spacing: 3px;
 }
 
 nav {
   display: flex;
-  gap: 22px;
+  align-items: center;
+  gap: 25px;
 }
 
 nav a {
   color: white;
   text-decoration: none;
   font-weight: bold;
-  transition: 0.3s ease;
+  transition: .3s;
 }
 
 nav a:hover {
   color: #00c8ff;
-  transform: translateY(-3px);
+}
 
+.menu-btn {
+  display: none;
+  padding: 8px 14px;
+  border: 1px solid #00c8ff;
+  border-radius: 6px;
+  color: white;
+  background: transparent;
+  cursor: pointer;
 }
 
 .hero {
@@ -74,27 +77,26 @@ nav a:hover {
   flex-direction: column;
   justify-content: center;
   align-items: flex-start;
-  background: linear-gradient(135deg, #06152e, #103c75);
+  background: radial-gradient(circle at top right, #164c86, #06152e 65%);
   overflow: hidden;
 }
 
 .hero h1 {
-  font-size: clamp(38px, 7vw, 68px);
   color: #00c8ff;
+  font-size: clamp(40px, 7vw, 70px);
+  line-height: 1.2;
   animation: jazzFadeUp 1s ease both;
 }
 
 .hero p {
-  font-size: 20px;
-  margin: 12px 0;
-  animation: jazzFadeUp 1s ease both;
-  animation-delay: 0.3s;
+  margin-top: 15px;
+  font-size: 19px;
+  animation: jazzFadeUp 1s ease .3s both;
 }
 
 .hero .btn {
-  margin-top: 20px;
-  animation: jazzFadeUp 1s ease both;
-  animation-delay: 0.6s;
+  margin-top: 25px;
+  animation: jazzFadeUp 1s ease .6s both;
 }
 
 @keyframes jazzFadeUp {
@@ -110,13 +112,13 @@ nav a:hover {
 
 .btn {
   display: inline-block;
-  background: #00aaff;
-  color: #06152e;
   padding: 12px 25px;
   border-radius: 7px;
+  background: #00baff;
+  color: #06152e;
   text-decoration: none;
   font-weight: bold;
-  transition: 0.3s;
+  transition: .3s;
 }
 
 .btn:hover {
@@ -126,19 +128,21 @@ nav a:hover {
 
 section {
   padding: 75px 8%;
+  scroll-margin-top: 80px;
 }
 
 .section-title {
+  margin-bottom: 30px;
   text-align: center;
   font-size: 35px;
   color: #00c8ff;
-  margin-bottom: 30px;
 }
 
 .about {
-  text-align: center;
   max-width: 850px;
   margin: auto;
+  text-align: center;
+  font-size: 18px;
 }
 
 .cards {
@@ -148,22 +152,24 @@ section {
 }
 
 .card {
-  background: #0d2852;
   padding: 30px;
+  background: #0d2852;
   border: 1px solid #174b80;
   border-radius: 12px;
   text-align: center;
-  transition: 0.3s;
+  transition: .3s;
 }
 
 .card:hover {
   transform: translateY(-8px);
   border-color: #00c8ff;
+  box-shadow: 0 8px 25px rgba(0,200,255,.12);
 }
 
 .card h3 {
   color: #00c8ff;
   margin-bottom: 12px;
+  font-size: 23px;
 }
 
 .contact {
@@ -171,26 +177,34 @@ section {
 }
 
 .contact p {
-  margin: 12px;
-}
-
-footer {
-  background: #030b1b;
-  text-align: center;
-  padding: 25px;
-  color: #b8c9df;
+  margin: 10px 0;
 }
 
 #themeBtn {
-  margin-top: 20px;
-  padding: 10px 20px;
+  margin-top: 22px;
+  padding: 11px 22px;
   border: 1px solid #00c8ff;
-  border-radius: 6px;
+  border-radius: 7px;
   background: transparent;
   color: white;
+  font-weight: bold;
   cursor: pointer;
+  transition: .3s;
 }
 
+#themeBtn:hover {
+  background: #00c8ff;
+  color: #06152e;
+}
+
+footer {
+  padding: 25px;
+  background: #030b1b;
+  color: #b8c9df;
+  text-align: center;
+}
+
+/* LIGHT THEME */
 body.light {
   background: #edf5ff;
   color: #10213c;
@@ -213,6 +227,157 @@ body.light .card {
   border-color: #b5d9ff;
 }
 
+body.light #themeBtn {
+  color: #10213c;
+}
+
 body.light footer {
   background: #d7eaff;
-  color: #
+  color: #10213c;
+}
+
+body.light .menu-btn {
+  color: #10213c;
+}
+
+/* MOBILE MENU */
+@media (max-width: 768px) {
+  header {
+    padding: 15px 6%;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    gap: 15px;
+    padding: 18px 0 5px;
+  }
+
+  nav.show {
+    display: flex;
+  }
+
+  .hero {
+    min-height: 70vh;
+    padding: 75px 7%;
+  }
+
+  section {
+    padding: 55px 7%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">JAZZ</div>
+
+  <button class="menu-btn" id="menuBtn" aria-expanded="false">
+    Menu ☰
+  </button>
+
+  <nav id="mainNav">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="hero" id="home">
+    <h1>Welcome to JAZZ</h1>
+    <p>Learn. Create. Develop.</p>
+    <p>Explore technology and learn website development.</p>
+    <a href="#about" class="btn">Explore More</a>
+  </section>
+
+  <section id="about">
+    <h2 class="section-title">About JAZZ</h2>
+    <div class="about">
+      <p>
+        Welcome to JAZZ Website Developer.
+        This is my website development learning project.
+        I am learning HTML, CSS and JavaScript
+        to create modern and beautiful websites.
+      </p>
+    </div>
+  </section>
+
+  <section id="services">
+    <h2 class="section-title">My Services</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>HTML</h3>
+        <p>Building the structure of websites.</p>
+      </div>
+
+      <div class="card">
+        <h3>CSS</h3>
+        <p>Creating beautiful website designs.</p>
+      </div>
+
+      <div class="card">
+        <h3>JavaScript</h3>
+        <p>Making websites interactive.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2 class="section-title">Contact</h2>
+    <p>Thank you for visiting my website!</p>
+    <p>Keep learning. Keep creating.</p>
+    <button id="themeBtn">Change Theme</button>
+  </section>
+
+</main>
+
+<footer>
+  <p>Created by JAZZ | 2026</p>
+  <p>Learn. Create. Develop.</p>
+</footer>
+
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const mainNav = document.getElementById("mainNav");
+
+menuBtn.addEventListener("click", function() {
+  mainNav.classList.toggle("show");
+
+  const isOpen = mainNav.classList.contains("show");
+  menuBtn.setAttribute("aria-expanded", isOpen);
+});
+
+document.querySelectorAll("#mainNav a").forEach(function(link) {
+  link.addEventListener("click", function() {
+    mainNav.classList.remove("show");
+    menuBtn.setAttribute("aria-expanded", "false");
+  });
+});
+
+const themeBtn = document.getElementById("themeBtn");
+
+themeBtn.addEventListener("click", function() {
+  document.body.classList.toggle("light");
+});
+</script>
+
+</body>
+</html>
