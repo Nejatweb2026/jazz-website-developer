@@ -1,383 +1,396 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#06152e">
-<meta name="description" content="JAZZ Website Developer">
-<title>JAZZ | Website Developer</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#06152e">
+  <meta name="description" content="JAZZ Website Developer">
+  <title>JAZZ | Website Developer</title>
 
-<style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
-}
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
 
-body {
-  font-family: Arial, Helvetica, sans-serif;
-  background: #06152e;
-  color: #f5f8ff;
-  line-height: 1.7;
-  transition: background .4s, color .4s;
-}
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #06152e;
+      color: #f5f8ff;
+      line-height: 1.7;
+      transition: background .4s, color .4s;
+    }
 
-header {
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  padding: 17px 8%;
-  background: #0a2550;
-  box-shadow: 0 3px 15px rgba(0,0,0,.25);
-}
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      padding: 17px 8%;
+      background: #0a2550;
+      box-shadow: 0 3px 15px rgba(0,0,0,.25);
+    }
 
-.logo {
-  color: #00c8ff;
-  font-size: 28px;
-  font-weight: 900;
-  letter-spacing: 3px;
-}
+    .logo {
+      color: #00c8ff;
+      font-size: 28px;
+      font-weight: 900;
+      letter-spacing: 3px;
+      animation: jazzGlow 2s ease-in-out infinite alternate;
+    }
 
-nav {
-  display: flex;
-  align-items: center;
-  gap: 25px;
-}
+    @keyframes jazzGlow {
+      from {
+        text-shadow: 0 0 5px #00c8ff;
+      }
+      to {
+        text-shadow:
+          0 0 10px #00c8ff,
+          0 0 25px #008cff,
+          0 0 40px #008cff;
+      }
+    }
 
-nav a {
-  color: white;
-  text-decoration: none;
-  font-weight: bold;
-  transition: .3s;
-}
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+    }
 
-nav a:hover {
-  color: #00c8ff;
-}
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: .3s;
+    }
 
-.menu-btn {
-  display: none;
-  padding: 8px 14px;
-  border: 1px solid #00c8ff;
-  border-radius: 6px;
-  color: white;
-  background: transparent;
-  cursor: pointer;
-}
+    nav a:hover {
+      color: #00c8ff;
+    }
 
-.hero {
-  min-height: 85vh;
-  padding: 100px 8%;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: flex-start;
-  background: radial-gradient(circle at top right, #164c86, #06152e 65%);
-  overflow: hidden;
-}
+    .menu-btn {
+      display: none;
+      padding: 8px 14px;
+      border: 1px solid #00c8ff;
+      border-radius: 6px;
+      color: white;
+      background: transparent;
+      cursor: pointer;
+    }
 
-.hero h1 {
-  color: #00c8ff;
-  font-size: clamp(40px, 7vw, 70px);
-  line-height: 1.2;
-  animation: jazzFadeUp 1s ease both;
-}
+    .hero {
+      min-height: 85vh;
+      padding: 100px 8%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      background: radial-gradient(circle at top right, #164c86, #06152e 65%);
+      overflow: hidden;
+    }
 
-.hero p {
-  margin-top: 15px;
-  font-size: 19px;
-  animation: jazzFadeUp 1s ease .3s both;
-}
+    .hero h1 {
+      color: #00c8ff;
+      font-size: clamp(40px, 7vw, 70px);
+      line-height: 1.2;
+      animation: jazzFadeUp 1s ease both;
+    }
 
-.hero .btn {
-  margin-top: 25px;
-  animation: jazzFadeUp 1s ease .6s both;
-}
+    .hero p {
+      margin-top: 15px;
+      font-size: 19px;
+      animation: jazzFadeUp 1s ease .3s both;
+    }
 
-@keyframes jazzFadeUp {
-  from {
-    opacity: 0;
-    transform: translateY(35px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
+    .hero .btn {
+      margin-top: 25px;
+      animation: jazzFadeUp 1s ease .6s both;
+    }
 
-.btn {
-  display: inline-block;
-  padding: 12px 25px;
-  border-radius: 7px;
-  background: #00baff;
-  color: #06152e;
-  text-decoration: none;
-  font-weight: bold;
-  transition: .3s;
-}
+    @keyframes jazzFadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(35px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
 
-.btn:hover {
-  background: white;
-  transform: translateY(-4px);
-}
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      border-radius: 7px;
+      background: #00baff;
+      color: #06152e;
+      text-decoration: none;
+      font-weight: bold;
+      transition: .3s;
+    }
 
-section {
-  padding: 75px 8%;
-  scroll-margin-top: 80px;
-}
+    .btn:hover {
+      background: white;
+      transform: translateY(-4px);
+    }
 
-.section-title {
-  margin-bottom: 30px;
-  text-align: center;
-  font-size: 35px;
-  color: #00c8ff;
-}
+    section {
+      padding: 75px 8%;
+      scroll-margin-top: 80px;
+    }
 
-.about {
-  max-width: 850px;
-  margin: auto;
-  text-align: center;
-  font-size: 18px;
-}
+    .section-title {
+      margin-bottom: 30px;
+      text-align: center;
+      font-size: 35px;
+      color: #00c8ff;
+    }
 
-.cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 22px;
-}
+    .about {
+      max-width: 850px;
+      margin: auto;
+      text-align: center;
+      font-size: 18px;
+    }
 
-.card {
-  padding: 30px;
-  background: #0d2852;
-  border: 1px solid #174b80;
-  border-radius: 12px;
-  text-align: center;
-  transition: .3s;
-}
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+    }
 
-.card:hover {
-  transform: translateY(-8px);
-  border-color: #00c8ff;
-  box-shadow: 0 8px 25px rgba(0,200,255,.12);
-}
+    .card {
+      padding: 30px;
+      background: #0d2852;
+      border: 1px solid #174b80;
+      border-radius: 12px;
+      text-align: center;
+      transition: .3s;
+    }
 
-.card h3 {
-  color: #00c8ff;
-  margin-bottom: 12px;
-  font-size: 23px;
-}
+    .card:hover {
+      transform: translateY(-8px);
+      border-color: #00c8ff;
+      box-shadow: 0 8px 25px rgba(0,200,255,.12);
+    }
 
-.contact {
-  text-align: center;
-}
+    .card h3 {
+      color: #00c8ff;
+      margin-bottom: 12px;
+      font-size: 23px;
+    }
 
-.contact p {
-  margin: 10px 0;
-}
+    .contact {
+      text-align: center;
+    }
 
-#themeBtn {
-  margin-top: 22px;
-  padding: 11px 22px;
-  border: 1px solid #00c8ff;
-  border-radius: 7px;
-  background: transparent;
-  color: white;
-  font-weight: bold;
-  cursor: pointer;
-  transition: .3s;
-}
+    .contact p {
+      margin: 10px 0;
+    }
 
-#themeBtn:hover {
-  background: #00c8ff;
-  color: #06152e;
-}
+    #themeBtn {
+      margin-top: 22px;
+      padding: 11px 22px;
+      border: 1px solid #00c8ff;
+      border-radius: 7px;
+      background: transparent;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      transition: .3s;
+    }
 
-footer {
-  padding: 25px;
-  background: #030b1b;
-  color: #b8c9df;
-  text-align: center;
-}
+    #themeBtn:hover {
+      background: #00c8ff;
+      color: #06152e;
+    }
 
-/* LIGHT THEME */
-body.light {
-  background: #edf5ff;
-  color: #10213c;
-}
+    footer {
+      padding: 25px;
+      background: #030b1b;
+      color: #b8c9df;
+      text-align: center;
+    }
 
-body.light header {
-  background: #d7eaff;
-}
+    /* LIGHT THEME */
+    body.light {
+      background: #edf5ff;
+      color: #10213c;
+    }
 
-body.light nav a {
-  color: #10213c;
-}
+    body.light header {
+      background: #d7eaff;
+    }
 
-body.light .hero {
-  background: linear-gradient(135deg, #d7eaff, #ffffff);
-}
+    body.light nav a {
+      color: #10213c;
+    }
 
-body.light .card {
-  background: white;
-  border-color: #b5d9ff;
-}
+    body.light .hero {
+      background: linear-gradient(135deg, #d7eaff, #ffffff);
+    }
 
-body.light #themeBtn {
-  color: #10213c;
-}
+    body.light .card {
+      background: white;
+      border-color: #b5d9ff;
+    }
 
-body.light footer {
-  background: #d7eaff;
-  color: #10213c;
-}
+    body.light #themeBtn {
+      color: #10213c;
+    }
 
-body.light .menu-btn {
-  color: #10213c;
-}
+    body.light footer {
+      background: #d7eaff;
+      color: #10213c;
+    }
 
-/* MOBILE MENU */
-@media (max-width: 768px) {
-  header {
-    padding: 15px 6%;
-  }
+    body.light .menu-btn {
+      color: #10213c;
+    }
 
-  .menu-btn {
-    display: block;
-  }
+    /* MOBILE MENU */
+    @media (max-width: 768px) {
+      header {
+        padding: 15px 6%;
+      }
 
-  nav {
-    display: none;
-    flex-direction: column;
-    width: 100%;
-    gap: 15px;
-    padding: 18px 0 5px;
-  }
+      .menu-btn {
+        display: block;
+      }
 
-  nav.show {
-    display: flex;
-  }
+      nav {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: 15px;
+        padding: 18px 0 5px;
+      }
 
-  .hero {
-    min-height: 70vh;
-    padding: 75px 7%;
-  }
+      nav.show {
+        display: flex;
+      }
 
-  section {
-    padding: 55px 7%;
-  }
-}
+      .hero {
+        min-height: 70vh;
+        padding: 75px 7%;
+      }
 
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    animation-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
-  }
-}
-</style>
+      section {
+        padding: 55px 7%;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<header>
-  <div class="logo">JAZZ</div>
+  <header>
+    <div class="logo">JAZZ</div>
 
-  <button class="menu-btn" id="menuBtn" aria-expanded="false">
-    Menu ☰
-  </button>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false">
+      Menu ☰
+    </button>
 
-  <nav id="mainNav">
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#services">Services</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</header>
+    <nav id="mainNav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-<main>
+  <main>
 
-  <section class="hero" id="home">
-    <h1>Welcome to JAZZ</h1>
+    <section class="hero" id="home">
+      <h1>Welcome to JAZZ</h1>
+      <p>Learn. Create. Develop.</p>
+      <p>Explore technology and learn website development.</p>
+      <a href="#about" class="btn">Explore More</a>
+    </section>
+
+    <section id="about">
+      <h2 class="section-title">About JAZZ</h2>
+      <div class="about">
+        <p>
+          Welcome to JAZZ Website Developer.
+          This is my website development learning project.
+          I am learning HTML, CSS and JavaScript
+          to create modern and beautiful websites.
+        </p>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2 class="section-title">My Services</h2>
+
+      <div class="cards">
+        <div class="card">
+          <h3>HTML</h3>
+          <p>Building the structure of websites.</p>
+        </div>
+
+        <div class="card">
+          <h3>CSS</h3>
+          <p>Creating beautiful website designs.</p>
+        </div>
+
+        <div class="card">
+          <h3>JavaScript</h3>
+          <p>Making websites interactive.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2 class="section-title">Contact</h2>
+      <p>Thank you for visiting my website!</p>
+      <p>Keep learning. Keep creating.</p>
+      <button id="themeBtn">Change Theme</button>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Created by JAZZ | 2026</p>
     <p>Learn. Create. Develop.</p>
-    <p>Explore technology and learn website development.</p>
-    <a href="#about" class="btn">Explore More</a>
-  </section>
+  </footer>
 
-  <section id="about">
-    <h2 class="section-title">About JAZZ</h2>
-    <div class="about">
-      <p>
-        Welcome to JAZZ Website Developer.
-        This is my website development learning project.
-        I am learning HTML, CSS and JavaScript
-        to create modern and beautiful websites.
-      </p>
-    </div>
-  </section>
+  <script>
+    const menuBtn = document.getElementById("menuBtn");
+    const mainNav = document.getElementById("mainNav");
 
-  <section id="services">
-    <h2 class="section-title">My Services</h2>
+    menuBtn.addEventListener("click", function() {
+      mainNav.classList.toggle("show");
 
-    <div class="cards">
-      <div class="card">
-        <h3>HTML</h3>
-        <p>Building the structure of websites.</p>
-      </div>
+      const isOpen = mainNav.classList.contains("show");
+      menuBtn.setAttribute("aria-expanded", isOpen);
+    });
 
-      <div class="card">
-        <h3>CSS</h3>
-        <p>Creating beautiful website designs.</p>
-      </div>
+    document.querySelectorAll("#mainNav a").forEach(function(link) {
+      link.addEventListener("click", function() {
+        mainNav.classList.remove("show");
+        menuBtn.setAttribute("aria-expanded", "false");
+      });
+    });
 
-      <div class="card">
-        <h3>JavaScript</h3>
-        <p>Making websites interactive.</p>
-      </div>
-    </div>
-  </section>
+    const themeBtn = document.getElementById("themeBtn");
 
-  <section id="contact" class="contact">
-    <h2 class="section-title">Contact</h2>
-    <p>Thank you for visiting my website!</p>
-    <p>Keep learning. Keep creating.</p>
-    <button id="themeBtn">Change Theme</button>
-  </section>
-
-</main>
-
-<footer>
-  <p>Created by JAZZ | 2026</p>
-  <p>Learn. Create. Develop.</p>
-</footer>
-
-<script>
-const menuBtn = document.getElementById("menuBtn");
-const mainNav = document.getElementById("mainNav");
-
-menuBtn.addEventListener("click", function() {
-  mainNav.classList.toggle("show");
-
-  const isOpen = mainNav.classList.contains("show");
-  menuBtn.setAttribute("aria-expanded", isOpen);
-});
-
-document.querySelectorAll("#mainNav a").forEach(function(link) {
-  link.addEventListener("click", function() {
-    mainNav.classList.remove("show");
-    menuBtn.setAttribute("aria-expanded", "false");
-  });
-});
-
-const themeBtn = document.getElementById("themeBtn");
-
-themeBtn.addEventListener("click", function() {
-  document.body.classList.toggle("light");
-});
-</script>
+    themeBtn.addEventListener("click", function() {
+      document.body.classList.toggle("light");
+    });
+  </script>
 
 </body>
 </html>
